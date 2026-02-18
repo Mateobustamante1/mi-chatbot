@@ -1,0 +1,54 @@
+{
+  "demo-store": {
+    "name": "Tienda Demo Mi-Chatbot",
+    "description": "Ejemplo de tienda online que vende remeras, buzos y gorras personalizadas.",
+    "extraInfo": "Hacemos envíos a todo el país. Cambios dentro de los 30 días con ticket.",
+    "faqs": [
+      {
+        "question": "¿Hacen envíos a todo el país?",
+        "answer": "Sí, hacemos envíos a todo el país a través de correo privado. El costo y el tiempo de entrega se calculan en el checkout según tu dirección."
+      },
+      {
+        "question": "¿Puedo cambiar un producto si no me gusta o no me queda bien?",
+        "answer": "Sí, podés realizar cambios dentro de los 30 días posteriores a la compra, siempre que el producto esté en buen estado y con su etiqueta. Solo necesitás el número de pedido o el ticket."
+      },
+      {
+        "question": "¿Qué medios de pago aceptan?",
+        "answer": "Aceptamos tarjetas de crédito y débito, Mercado Pago y transferencias bancarias. En promociones especiales puede haber cuotas sin interés."
+      }
+    ],
+    "products": [
+      {
+        "id": "rem-clasica-negra",
+        "name": "Remera clásica negra",
+        "description": "Remera unisex de algodón peinado, color negro.",
+        "price": 14990,
+        "currency": "ARS",
+        "stock": 34,
+        "tags": ["remera", "negra", "unisex", "ropa"],
+        "checkoutUrl": "https://tu-tienda.com/productos/remera-clasica-negra"
+      },
+      {
+        "id": "buzo-capucha-gris",
+        "name": "Buzo con capucha gris",
+        "description": "Buzo tipo hoodie color gris, interior frisa.",
+        "price": 24990,
+        "currency": "ARS",
+        "stock": 12,
+        "tags": ["buzo", "gris", "invierno"],
+        "checkoutUrl": "https://tu-tienda.com/productos/buzo-capucha-gris"
+      },
+      {
+        "id": "gorra-logo",
+        "name": "Gorra con logo bordado",
+        "description": "Gorra regulable con logo bordado en el frente.",
+        "price": 9990,
+        "currency": "ARS",
+        "stock": 50,
+        "tags": ["gorra", "accesorios", "logo"],
+        "checkoutUrl": "https://tu-tienda.com/productos/gorra-logo-bordado"
+      }
+    ]
+  }
+}
+
